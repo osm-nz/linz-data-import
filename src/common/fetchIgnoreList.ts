@@ -2,8 +2,9 @@ import { createReadStream } from 'node:fs';
 import { join } from 'node:path';
 import { Readable } from 'node:stream';
 import csv from 'csv-parser';
-import { type IgnoreFile, mock } from '../preprocess/const.js';
+import type { IgnoreFile } from '../extraLayers/linzTopo/getT50IDsToSkip.js';
 
+const mock = false;
 export const spreadsheetId = '1BNrUQof78t-OZlCHF3n_MKnYDARFoCRZB7xKxQPmKds';
 
 export async function fetchIgnoreList(

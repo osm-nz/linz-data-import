@@ -16,9 +16,6 @@ export function uniq<T>(value: T, index: number, self: T[]): boolean {
   return self.indexOf(value) === index;
 }
 
-export const timeout = (ms: number): Promise<void> =>
-  new Promise((callback) => setTimeout(callback, ms));
-
 /** checks if an ISO date exists and if it it's less than X years old */
 export const isChecked = (v: string | undefined): CheckDate => {
   if (!v) return CheckDate.No;

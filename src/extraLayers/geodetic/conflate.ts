@@ -2,7 +2,7 @@ import { promises as fs } from 'node:fs';
 import { join } from 'node:path';
 import { geoSphericalDistance } from '@id-sdk/geo';
 import type { GeoJsonFeature, HandlerReturn } from '../../types.js';
-import { createDiamond } from '../../action/util/index.js';
+import { createDiamond } from '../../action/util/createDiamond.js';
 import type { LINZMarker, OsmMarker } from './const.js';
 import { checkStatus } from './checkStatus.js';
 

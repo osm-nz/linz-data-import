@@ -3,7 +3,9 @@ import { join } from 'node:path';
 import pbf2json, { type Item } from 'pbf2json';
 import through from 'through2';
 import { fetchIgnoreList } from '../../common/index.js';
-import type { IgnoreFile } from '../../preprocess/const.js';
+
+/** more performant to lookup an object */
+export type IgnoreFile = Record<string, 1>;
 
 const PATH = join(import.meta.dirname, '../../../data/t50ids.json');
 

@@ -21,32 +21,14 @@ jobs:
 
       - name: ⏬ Install
         run: |
-          sudo apt-get install osmium-tool -y
           npm ci
 
       - name: ✨ Lint
         run: |
           npm run lint
 
-      - name: 🔣 Validate taginfo.json
-        run: |
-          node -e 'require("./taginfo.json")'
-
       - name: 🧪 Test
         run: |
-          mkdir -p data
           npm run test:ci
         env:
           FORCE_COLOR: 1
-          LINZ_API_KEY: ${{ secrets.LINZ_API_KEY }}
-
-      - name: 😥 Print snapshot diff on failure
-        if: failure()
-        run: |
-          git diff --color=always
-
-      - name: 📈 Coveralls
-        uses: coverallsapp/github-action@v1.1.2
-        with:
-          github-token: ${{ secrets.github_token }}
-        continue-on-error: true

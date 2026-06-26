@@ -1,10 +1,7 @@
-import { config as dotenv } from 'dotenv';
 import type { BBox } from '../../types.js';
 import { conflate } from './conflate.js';
 import { readFromPlanet } from './readFromPlanet.js';
 import { readLINZData } from './readLINZData.js';
-
-dotenv();
 
 const bbox: BBox = {
   minLng: 165.7017633330705,

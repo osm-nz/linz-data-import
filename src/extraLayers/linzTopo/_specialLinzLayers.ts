@@ -10,10 +10,10 @@ import type {
   GeoJsonFeature,
   Tags,
 } from '../../types.js';
-import type { IgnoreFile } from '../../preprocess/const.js';
 import { getFirstCoord, hash } from '../../common/index.js';
 import { wktToGeoJson } from './geoOperations/index.js';
 import { type Chart, getBestChart } from './seamarkTagging/index.js';
+import type { IgnoreFile } from './getT50IDsToSkip.js';
 
 const existsAsync = (path: string) =>
   fs
